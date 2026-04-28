@@ -1,0 +1,282 @@
+.box {
+  width: 100%;
+  height: 88vh;
+}
+
+.dashboard-page {
+  font-family: 'Inter', sans-serif;
+  color: #333;
+}
+
+.page-header {
+  margin-bottom: 2rem;
+
+  .header-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .excel-actions {
+    display: flex;
+    gap: 0.75rem;
+  }
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: none;
+  transition: all 0.3s;
+  font-family: inherit;
+}
+
+.btn-primary {
+  background-color: #81E979;
+  color: white;
+
+  &:hover {
+    background-color: #6bd063;
+    box-shadow: 0 4px 10px rgba(129, 233, 121, 0.3);
+  }
+}
+
+.btn-success {
+  background-color: #27ae60;
+  color: white;
+
+  &:hover {
+    background-color: #219150;
+    box-shadow: 0 4px 10px rgba(39, 174, 96, 0.2);
+  }
+}
+
+.btn-info {
+  background-color: #3498db;
+  color: white;
+
+  &:hover {
+    background-color: #2980b9;
+    box-shadow: 0 4px 10px rgba(52, 152, 219, 0.2);
+  }
+}
+
+.btn-warning {
+  background-color: #f39c12;
+  color: white;
+
+  &:hover {
+    background-color: #e67e22;
+    box-shadow: 0 4px 10px rgba(243, 156, 18, 0.2);
+  }
+}
+
+.btn-secondary {
+  background-color: #f1f1f1;
+  color: #555;
+
+  &:hover {
+    background-color: #e5e5e5;
+  }
+}
+
+.btn-outline {
+  background: white;
+  color: #2c3e50;
+  border: 1px solid #ddd;
+
+  &:hover {
+    border-color: #2c3e50;
+  }
+}
+
+.membership-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.membership-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eee;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s;
+  position: relative;
+  overflow: hidden;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  &.highlight {
+    border: 2px solid #81E979;
+    background: linear-gradient(to bottom, #ffffff, #f4fdf3);
+
+    .tier-price {
+      color: #81E979;
+    }
+  }
+}
+
+.tier-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #eee;
+
+  h3 {
+    margin: 0 0 1rem 0;
+    font-size: 1.5rem;
+    color: #2c3e50;
+  }
+
+  .tier-price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c3e50;
+
+    span {
+      font-size: 1rem;
+      color: #999;
+      font-weight: normal;
+    }
+  }
+
+  .popular-badge {
+    position: absolute;
+    top: 15px;
+    right: -30px;
+    background: #81E979;
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 5px 30px;
+    transform: rotate(45deg);
+  }
+}
+
+.tier-stats {
+  margin-bottom: 2rem;
+
+  .stat {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed #eee;
+
+    span {
+      color: #666;
+    }
+
+    strong {
+      color: #2c3e50;
+    }
+  }
+}
+
+.tier-actions {
+  display: flex;
+  gap: 1rem;
+
+  .btn {
+    flex: 1;
+    justify-content: center;
+  }
+}
+
+.card-body {
+  flex-grow: 1;
+
+  .description {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .limit-info {
+    font-size: 0.9rem;
+    color: #555;
+    background: #f8f9fa;
+    padding: 0.8rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+
+    i {
+      color: #81E979;
+      margin-right: 0.5rem;
+    }
+
+    strong {
+      color: #2c3e50;
+      font-size: 1.05rem;
+    }
+  }
+}
+
+.btn-danger {
+  background: white;
+  color: #e74c3c;
+  border: 1px solid #ffccd5;
+
+  &:hover {
+    background-color: #ffebee;
+    border-color: #ffb3c1;
+  }
+}
+
+// Dialog Form Styles
+.pkg-form {
+  .field {
+    margin-bottom: 1.5rem;
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      color: #2c3e50;
+    }
+
+    textarea {
+      width: 100%;
+      resize: vertical;
+      padding: 0.5rem;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-family: inherit;
+
+      &:focus {
+        border-color: #81E979;
+        outline: none;
+      }
+    }
+  }
+}
+
+:host ::v-deep {
+  .p-dialog-header {
+    background: #f8f9fa;
+    border-bottom: 1px solid #eee;
+  }
+
+  .p-dialog-footer {
+    border-top: 1px solid #eee;
+    padding: 1rem;
+  }
+}

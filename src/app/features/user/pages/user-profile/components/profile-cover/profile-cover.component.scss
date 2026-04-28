@@ -1,0 +1,64 @@
+@import "../../_variables.scss";
+
+
+
+
+.profile-cover {
+    position: relative;
+    
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    
+}
+
+
+.profile-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+    display: block;
+    transition: transform 0.4s;
+    
+}
+
+.profile-cover img:hover {
+    transform: scale(1.01);
+    
+}
+
+
+.profile-cover__actions {
+    position: absolute;
+    
+    top: 16px;
+    right: 24px;
+    z-index: 10;
+    
+}
+
+
+.btn-change-image {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: $color-white;
+    color: $color-text-medium;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    border: none;
+}
+
+.btn-change-image:hover {
+    background: #f9fafb;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.13);
+}
+
+.hidden-input {
+    display: none;
+}
